@@ -314,7 +314,7 @@
         <div class="destino d-c"><i></i><b>Compromisso</b><span>Um valor que você já prometeu pagar.</span></div>
         <div class="destino d-f"><i></i><b>Futuro</b><span>Dinheiro separado para objetivos e imprevistos.</span></div>
       </div>
-      <p class="sem-certo"><strong>Não existe resposta certa.</strong> Cada pessoa decide o que é essencial na própria vida. Responda pensando na sua realidade.</p>
+      <p class="sem-certo"> Cada pessoa decide o que é essencial na própria vida. Responda pensando na sua realidade.</p>
       <div class="acoes">
         <button class="bt bt-ink" type="button" id="bt-comecar">Começar</button>
         <button class="bt" type="button" id="bt-recomecar" hidden>Começar de novo</button>
@@ -385,7 +385,8 @@
 
   <section class="card" aria-labelledby="t-entrada">
     <div class="passo"><b>1</b><h2 id="t-entrada">Quanto entra</h2></div>
-    <p class="ajuda">O salário líquido: o que realmente cai na conta, já com os descontos.</p>
+    <p class="ajuda">O salário líquido: o que realmente cai na conta, já com os descontos.<br>
+    Você pode adicionar o valor do vale-alimentação e do auxílio-combustível, se houver.</p>
     <div class="linha-entrada">
       <label class="campo"><span>Valor por mês</span><span class="caixa"><i>R$</i><input id="entrada" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="Valor que cai na conta por mês, em reais"></span></label>
       <label class="campo"><span>Cai no dia</span><span class="caixa"><input id="dia-salario" type="number" inputmode="numeric" min="1" max="31" placeholder="—" aria-label="Dia do mês em que o salário cai"></span></label>
@@ -459,7 +460,7 @@
   'use strict';
   // 30 gastos, misturados de propósito. "nota" = por que a resposta costuma variar.
   var GASTOS = [
-    ['aluguel', 'Aluguel'],
+    ['aluguel/gastos com a casa', 'Aluguel/Gastos com a Casa'],
     ['delivery', 'Delivery no fim de semana'],
     ['parc_cel', 'Parcela do celular novo'],
     ['reserva', 'Reserva para imprevistos'],
